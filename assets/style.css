@@ -1,0 +1,404 @@
+/* Moondrop Dawn Pro — Apple HIG / macOS Dark Minimalist Theme */
+
+window {
+    background-color: #161618;
+    color: #f5f5f7;
+    font-family: "SF Pro Display", "SF Pro Text", "Inter", "Adwaita Sans", "Cantarell", sans-serif;
+}
+
+headerbar {
+    background-color: #1c1c1e;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    box-shadow: none;
+    padding: 4px 8px;
+}
+
+.window-title {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.1px;
+    color: #f5f5f7;
+}
+
+.window-subtitle {
+    font-size: 11px;
+    font-weight: 400;
+    color: #8e8e93;
+}
+
+/* Section Headers (macOS System Settings style) */
+.section-header {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    color: #aeaeb2;
+    margin-left: 4px;
+    margin-bottom: 2px;
+}
+
+/* Grouped Cards (macOS Inset Grouped Containers) */
+.apple-card {
+    background-color: #242426;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    padding: 14px 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+/* Hero Device Card (AirPods / About This Mac inspired) */
+.hero-card {
+    background: linear-gradient(180deg, #2a2a2d 0%, #222224 100%);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 16px;
+    padding: 14px 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.brand-title {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    color: #f5f5f7;
+}
+
+.hero-specs {
+    font-size: 12px;
+    color: #98989d;
+}
+
+.chip-specs {
+    font-size: 11px;
+    font-weight: 600;
+    color: #d1d1d6;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 999px;
+    padding: 2px 10px;
+}
+
+/* Connection Status Pill */
+.status-badge-connected {
+    background-color: rgba(48, 209, 88, 0.14);
+    border: 1px solid rgba(48, 209, 88, 0.28);
+    border-radius: 999px;
+    padding: 3px 10px;
+    color: #30d158;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-badge-disconnected {
+    background-color: rgba(255, 69, 58, 0.14);
+    border: 1px solid rgba(255, 69, 58, 0.28);
+    border-radius: 999px;
+    padding: 3px 10px;
+    color: #ff453a;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.dot-connected {
+    background-color: #30d158;
+    border-radius: 999px;
+    min-width: 7px;
+    min-height: 7px;
+}
+
+.dot-disconnected {
+    background-color: #ff453a;
+    border-radius: 999px;
+    min-width: 7px;
+    min-height: 7px;
+}
+
+/* Volume Readout */
+.vol-number {
+    font-size: 40px;
+    font-weight: 700;
+    color: #f5f5f7;
+    letter-spacing: -1.5px;
+    font-variant-numeric: tabular-nums;
+}
+
+.vol-max {
+    font-size: 15px;
+    font-weight: 500;
+    color: #8e8e93;
+    margin-bottom: 8px;
+}
+
+.vol-db {
+    font-size: 12px;
+    font-weight: 500;
+    color: #d1d1d6;
+    background-color: rgba(255, 255, 255, 0.07);
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Apple Control Center Style Slider */
+scale.vol-slider trough {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+    min-height: 8px;
+    border: none;
+}
+
+scale.vol-slider highlight {
+    background-color: #f5f5f7;
+    border-radius: 999px;
+    min-height: 8px;
+}
+
+scale.vol-slider slider {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 999px;
+    min-width: 22px;
+    min-height: 22px;
+    margin: -7px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    transition: transform 120ms ease;
+}
+
+scale.vol-slider slider:hover {
+    background-color: #ffffff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.55);
+}
+
+/* Step & Preset Pill Buttons */
+.step-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #f5f5f7;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 4px 12px;
+    min-height: 32px;
+    transition: background-color 140ms ease;
+}
+
+.step-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.mute-btn-active {
+    background-color: rgba(255, 69, 58, 0.18);
+    border: 1px solid rgba(255, 69, 58, 0.45);
+    color: #ff6961;
+}
+
+.mute-btn-active:hover {
+    background-color: rgba(255, 69, 58, 0.25);
+}
+
+.preset-btn {
+    background-color: transparent;
+    color: #98989d;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 12px;
+    transition: all 140ms ease;
+}
+
+.preset-btn:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+    color: #f5f5f7;
+}
+
+/* macOS NSSegmentedControl Style */
+.segmented-box {
+    background-color: rgba(0, 0, 0, 0.32);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+    padding: 3px;
+}
+
+.segment-btn {
+    background: transparent;
+    color: #aeaeb2;
+    border: none;
+    border-radius: 7px;
+    padding: 6px 12px;
+    font-weight: 500;
+    font-size: 12px;
+    transition: all 150ms ease;
+}
+
+.segment-btn:hover {
+    color: #f5f5f7;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.segment-btn:checked {
+    background-color: #48484a;
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Subtle Helper Caption */
+.apple-caption {
+    font-size: 11px;
+    color: #8e8e93;
+}
+
+/* LED Status Indicator Dot */
+.led-visual-glow-on {
+    background-color: #0a84ff;
+    border-radius: 999px;
+    min-width: 10px;
+    min-height: 10px;
+    box-shadow: 0 0 8px rgba(10, 132, 255, 0.65);
+}
+
+.led-visual-glow-temp {
+    background-color: #ff9f0a;
+    border-radius: 999px;
+    min-width: 10px;
+    min-height: 10px;
+    box-shadow: 0 0 6px rgba(255, 159, 10, 0.45);
+}
+
+.led-visual-glow-off {
+    background-color: #48484a;
+    border: 1px solid #636366;
+    border-radius: 999px;
+    min-width: 10px;
+    min-height: 10px;
+}
+
+/* Grouped Digital Filter Rows */
+.filter-list {
+    background-color: #242426;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    padding: 6px;
+}
+
+.filter-card {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 9px 12px;
+    margin: 1px 0;
+    transition: all 140ms ease;
+}
+
+.filter-card:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.filter-card:checked {
+    background-color: rgba(10, 132, 255, 0.16);
+    border: 1px solid rgba(10, 132, 255, 0.45);
+}
+
+.filter-icon-badge {
+    background-color: rgba(255, 255, 255, 0.07);
+    border-radius: 8px;
+    min-width: 32px;
+    min-height: 32px;
+    color: #d1d1d6;
+}
+
+.filter-card:checked .filter-icon-badge {
+    background-color: #0a84ff;
+    color: #ffffff;
+}
+
+.filter-name {
+    font-weight: 600;
+    font-size: 13px;
+    color: #f5f5f7;
+}
+
+.filter-desc {
+    font-size: 11px;
+    color: #98989d;
+}
+
+.filter-tag {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #aeaeb2;
+}
+
+.filter-card:checked .filter-tag {
+    background-color: rgba(10, 132, 255, 0.25);
+    color: #64d2ff;
+}
+
+/* Primary & Secondary Action Buttons (Apple HIG) */
+.action-primary {
+    background-color: #0a84ff;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 13px;
+    border-radius: 10px;
+    border: none;
+    padding: 9px 16px;
+    transition: background-color 140ms ease;
+}
+
+.action-primary:hover {
+    background-color: #409cff;
+}
+
+.action-secondary {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #f5f5f7;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 10px;
+    padding: 9px 16px;
+    font-weight: 500;
+    font-size: 13px;
+    transition: background-color 140ms ease;
+}
+
+.action-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Language Selector */
+.lang-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #f5f5f7;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    min-height: 26px;
+}
+
+.lang-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.lang-menu-item {
+    background: transparent;
+    color: #f5f5f7;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.lang-menu-item:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.lang-menu-item-active {
+    background-color: rgba(10, 132, 255, 0.22);
+    color: #64d2ff;
+    font-weight: 600;
+}

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=DawnPro GUI
+Comment=Control the Moondrop Dawn Pro AMP/DAC
+Exec=dawnpro-gui
+Icon=moondrop
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;
+StartupWMClass=com.moondrop.dawnpro

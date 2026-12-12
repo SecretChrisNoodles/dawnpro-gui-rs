@@ -1,0 +1,1 @@
+SUBSYSTEM=="usb", ATTRS{idVendor}=="2fc6", ATTRS{idProduct}=="f06a", MODE="0666", TAG+="uaccess"
